@@ -1,23 +1,19 @@
-# Hi, I'm Lucas Longo
+# Lucas Longo
 
-Full-Stack Developer building web apps, AI workflows, and real-time automation bots. I run [monchox.dev](https://monchox.dev), where I build custom software and tools for businesses and creators.
+Full-stack developer. Through [monchox.dev](https://monchox.dev/) I build web apps, AI workflows and real-time automation bots for businesses and creators.
 
-Most of my production code lives in private repositories, so here is a quick overview of what I ship and maintain.
+Most of my production code is in private repositories, so this page lists what I've built instead.
 
-### Selected Work
+## What I've built
 
-* **[Monchox](https://monchox.dev)** — Web engineering, SEO, and business automation studio.
-* **[Cierre Express](https://cierre.monchox.dev)** — Web and mobile app for daily cash register and digital wallet reconciliation for local businesses.
-* **Real-Time Live Streaming Bots** — Python pipelines combining live event listeners, multi-model AI APIs, TTS, and automated browser overlays.
+- [Cierre Express](https://cierre.monchox.dev/): web and mobile app for daily cash register and digital wallet reconciliation, made for local businesses.
+- Live streaming bots: Python pipelines that listen to live events, call several AI models, generate speech with TTS and drive browser overlays automatically.
+- [Monchox](https://monchox.dev/): my studio for web development, SEO and business automation.
 
-### Stack
+## Stack
 
-* **Backend & Automation:** Python, Node.js, REST APIs, AI integrations (Gemini, Claude)
-* **Frontend:** Next.js, JavaScript, HTML, CSS
-* **Infrastructure:** Vercel, Railway, Cloudflare
+Python, Node.js, REST APIs, Gemini and Claude integrations, Next.js, JavaScript, HTML and CSS. Deployed on Vercel, Railway and Cloudflare.
 
-### Contact
+## Work with me
 
-* Website: [monchox.dev](https://monchox.dev)
-* LinkedIn: [linkedin.com/in/lucasmdlongo](https://www.linkedin.com/in/lucasmdlongo)
-* Email: contacto@monchox.dev
+If you need a web app, an automation or a bot, write to [contacto@monchox.dev](mailto:contacto@monchox.dev) or find me on [LinkedIn](https://www.linkedin.com/in/lucasmdlongo).
