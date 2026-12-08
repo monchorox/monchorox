@@ -1,19 +1,34 @@
-# Lucas Longo
+### Full-Stack & AI Systems Engineer | Open-Source Maintainer
 
-Full-stack developer. Through [monchox.dev](https://monchox.dev/) I build web apps, AI workflows and real-time automation bots for businesses and creators.
+I build production web applications, developer tools for AI agents, and real-time automation workflows using **Python (FastAPI)**, **TypeScript / Next.js**, and **LLM APIs**.
 
-Most of my production code is in private repositories, so this page lists what I've built instead.
+Currently maintaining open-source tooling for the MCP and AI agent ecosystem while shipping custom software at [monchox.dev](https://monchox.dev).
 
-## What I've built
+---
 
-- [Cierre Express](https://cierre.monchox.dev/): web and mobile app for daily cash register and digital wallet reconciliation, made for local businesses.
-- Live streaming bots: Python pipelines that listen to live events, call several AI models, generate speech with TTS and drive browser overlays automatically.
-- [Monchox](https://monchox.dev/): my studio for web development, SEO and business automation.
+### Maintained Open-Source Projects
 
-## Stack
+* **[mcp-trace](https://github.com/monchorox/mcp-trace)** — Zero-dependency CLI proxy, p95 latency profiler, and JSON-RPC replay debugger for Model Context Protocol (MCP) stdio servers (`TypeScript`).
+* **[fastapi-nextjs-agent-starter](https://github.com/monchorox/fastapi-nextjs-agent-starter)** — Production-ready FastAPI + Next.js App Router starter with typed SSE streaming, tool execution traces, rate limiting, and security headers (`Python` / `TypeScript`).
+* **[pocket-jarvis](https://github.com/monchorox/pocket-jarvis)** — Lightweight (~80 MB RAM, CPU-only) real-time voice assistant powered by Gemini Live API with adaptive VAD and local system tools (`Python`).
 
-Python, Node.js, REST APIs, Gemini and Claude integrations, Next.js, JavaScript, HTML and CSS. Deployed on Vercel, Railway and Cloudflare.
+---
 
-## Work with me
+### Selected Open-Source Contributions
 
-If you need a web app, an automation or a bot, write to [contacto@monchox.dev](mailto:contacto@monchox.dev) or find me on [LinkedIn](https://www.linkedin.com/in/lucasmdlongo).
+* **[shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent)** — Merged 6+ PRs improving multi-agent workflow UX, session recovery, keyboard navigation, and localized API error handling (`X-Error-Code`).
+* **[TheVicky1/Safai_OS](https://github.com/TheVicky1/Safai_OS)** — Merged 4+ PRs covering computer vision dataset inspection (`inspect_dataset.py`), secret-scanning security tests, HTTP security headers middleware, and shared UI utilities.
+* **[tisankanj/slop-check](https://github.com/tisankanj/slop-check)** — Merged multiple static analysis rules and language parsers for detecting AI-generated code artifacts in git diffs.
+* **[SynthReaper/Kenri](https://github.com/SynthReaper/Kenri)** — Hardened CSV/JSON bulk input parsing against malformed payloads and added CI documentation anchor checks.
+
+---
+
+### Core Stack
+
+* **Backend & AI:** Python, FastAPI, Node.js, SSE Streaming, Model Context Protocol (MCP), Gemini / OpenAI / Claude APIs
+* **Frontend:** TypeScript, React, Next.js (App Router), Tailwind CSS
+* **Infra & Tooling:** GitHub Actions CI, Docker, Linux, Vercel, Railway, Cloudflare
+
+---
+
+📫 **Contact:** [contacto@monchox.dev](mailto:contacto@monchox.dev) · [LinkedIn](https://www.linkedin.com/in/lucasmdlongo) · [monchox.dev](https://monchox.dev)
