@@ -1,25 +1,36 @@
-### Full-Stack & AI Systems Engineer | Open-Source Maintainer
+### Full-Stack & AI Systems Engineer · Open-Source Maintainer
 
 I build production web applications, developer tools for AI agents, and real-time automation workflows using **Python (FastAPI)**, **TypeScript / Next.js**, and **LLM APIs**.
 
-Currently maintaining open-source tooling for the MCP and AI agent ecosystem while shipping custom software at [monchox.dev](https://monchox.dev).
+Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosystem (with **12+ external contributors** merged) while shipping custom software and micro-SaaS products at [monchox.dev](https://monchox.dev/).
 
 ---
 
 ### Maintained Open-Source Projects
 
-* **[mcp-trace](https://github.com/monchorox/mcp-trace)** — Zero-dependency CLI proxy, p95 latency profiler, and JSON-RPC replay debugger for Model Context Protocol (MCP) stdio servers (`TypeScript`).
-* **[fastapi-nextjs-agent-starter](https://github.com/monchorox/fastapi-nextjs-agent-starter)** — Production-ready FastAPI + Next.js App Router starter with typed SSE streaming, tool execution traces, rate limiting, and security headers (`Python` / `TypeScript`).
-* **[pocket-jarvis](https://github.com/monchorox/pocket-jarvis)** — Lightweight (~80 MB RAM, CPU-only) real-time voice assistant powered by Gemini Live API with adaptive VAD and local system tools (`Python`).
+* **[mcp-trace](https://github.com/monchorox/mcp-trace)** — Zero-dependency CLI proxy, p95 latency profiler, latency histograms, live `tail`, `diff`, and strict JSON-RPC replay debugger for Model Context Protocol (MCP) stdio servers (`TypeScript`, 6 external contributors).
+* **[fastapi-nextjs-agent-starter](https://github.com/monchorox/fastapi-nextjs-agent-starter)** — Production-ready FastAPI + Next.js App Router starter with typed SSE streaming, tool traces, rate limiting, prompt-length guards, and security headers (`Python` / `TypeScript`, 8 external contributors).
+* **[pocket-jarvis](https://github.com/monchorox/pocket-jarvis)** — Lightweight (~80 MB RAM, CPU-only) real-time voice assistant powered by Gemini Live API with adaptive VAD, Markdown session logs (`--save-log`), custom app shortcuts, and 27 safe local tools (`Python`).
 
 ---
 
-### Selected Open-Source Contributions
+### Production Products
 
-* **[shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent)** — Merged 6+ PRs improving multi-agent workflow UX, session recovery, keyboard navigation, and localized API error handling (`X-Error-Code`).
-* **[TheVicky1/Safai_OS](https://github.com/TheVicky1/Safai_OS)** — Merged 4+ PRs covering computer vision dataset inspection (`inspect_dataset.py`), secret-scanning security tests, HTTP security headers middleware, and shared UI utilities.
-* **[tisankanj/slop-check](https://github.com/tisankanj/slop-check)** — Merged multiple static analysis rules and language parsers for detecting AI-generated code artifacts in git diffs.
-* **[SynthReaper/Kenri](https://github.com/SynthReaper/Kenri)** — Hardened CSV/JSON bulk input parsing against malformed payloads and added CI documentation anchor checks.
+* **[monchox.dev](https://monchox.dev/)** — Studio for custom web apps, AI automations, and interactive bots (Argentina, Italy & remote).
+* **[eldragon11.com](https://eldragon11.com/)** — Multilingual AI tarot platform (5 languages, 78 custom stained-glass cards, accounts, and subscriptions).
+* **[CierreExpress](https://cierre.monchox.dev/)** — Offline-first daily cash-register closing micro-app for retail shops.
+
+---
+
+### Selected Open-Source Contributions (27+ Merged PRs)
+
+* **[shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent)** — 7 merged PRs improving multi-agent workflow UX, worker terminal state alignment, keyboard navigation, and localized API error handling (`X-Error-Code`).
+* **[TheVicky1/Safai_OS](https://github.com/TheVicky1/Safai_OS)** — 6 merged PRs covering computer vision dataset inspection, startup config validation, `AbortController` timeouts, HTTP security headers middleware, and secret-scanning tests.
+* **[tisankanj/slop-check](https://github.com/tisankanj/slop-check)** — 5 merged PRs adding static analysis rules, Rust test detection, and CLI base-branch warnings for detecting AI-generated code artifacts in git diffs.
+* **[FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens)** — 3 merged PRs translating the `docs/rules/` static-analysis reference into Spanish (including drift and DOL001–DOL041).
+* **[xukobong/nodedots](https://github.com/xukobong/nodedots)** — 2 merged PRs fixing catch-all/optional catch-all route matching and engine dependency analysis.
+* **[SynthReaper/Kenri](https://github.com/SynthReaper/Kenri)** — 2 merged PRs hardening CSV/JSON bulk input parsing and adding CI documentation anchor checks.
+* **[prapaa-ai/agav](https://github.com/prapaa-ai/agav)** & **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** — Merged improvements across terminal AI coding agent workflows and UI quality tooling.
 
 ---
 
@@ -31,4 +42,4 @@ Currently maintaining open-source tooling for the MCP and AI agent ecosystem whi
 
 ---
 
-📫 **Contact:** [contacto@monchox.dev](mailto:contacto@monchox.dev) · [LinkedIn](https://www.linkedin.com/in/lucasmdlongo) · [monchox.dev](https://monchox.dev)
+📫 **Contact:** [contacto@monchox.dev](mailto:contacto@monchox.dev) · [LinkedIn](https://www.linkedin.com/in/lucasmdlongo) · [monchox.dev](https://monchox.dev/) · [TikTok](https://www.tiktok.com/@monchorox)
