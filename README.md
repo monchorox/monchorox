@@ -6,10 +6,16 @@ Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosy
 
 ---
 
-### Certifications & Badges
+### Certifications & Badges (Anthropic · Claude Academy)
 
-* **AI Fluency for builders** — *Claude Academy* (Issued Dec 20, 2026) · [Verify badge](https://academy.claude.com/verify/3419b6a13f3cc97925183fdd6a0a442e)
-* **AI Fluency: Framework and foundations** — *Claude Academy* (Issued Dec 19, 2026) · [Verify badge](https://academy.claude.com/verify/037efd9d61d148ef01ff3e7d4b6f1ecd)
+* **AI Fluency for builders** (Dec 2026) · [Verify](https://academy.claude.com/verify/3419b6a13f3cc97925183fdd6a0a442e)
+* **AI Fluency: Framework and foundations** (Dec 2026) · [Verify](https://academy.claude.com/verify/037efd9d61d148ef01ff3e7d4b6f1ecd)
+* **Model Context Protocol: Advanced topics** (Dec 2026) · [Verify](https://academy.claude.com/verify/4dc3f3da118bc7aa4926354808f95dfd)
+* **Claude Code 101** (Dec 2026) · [Verify](https://academy.claude.com/verify/71be8f6ee677aec5aae63b35e9670e63)
+* **Introduction to Model Context Protocol** (Dec 2026) · [Verify](https://academy.claude.com/verify/5c8e3193a6acd9e0ba97c778821e06a9)
+* **Building effective human-agent teams (beta)** (Nov 2026) · [Verify](https://academy.claude.com/verify/5d7a151664dcfed22cc80ad262a4b897)
+* **Claude Code in action** (Nov 2026) · [Verify](https://academy.claude.com/verify/6e2a4653e3f3ff6ba44903806cf0b642)
+* **Claude 101** (Nov 2026) · [Verify](https://academy.claude.com/verify/5b7e2f43dc2a24b846b0e16bdea538e0)
 
 ---
 
