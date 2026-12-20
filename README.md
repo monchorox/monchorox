@@ -2,14 +2,21 @@
 
 I build production web applications, developer tools for AI agents, and real-time automation workflows using **Python (FastAPI)**, **TypeScript / Next.js**, and **LLM APIs**.
 
-Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosystem (with **12+ external contributors** merged) while shipping custom software and micro-SaaS products at [monchox.dev](https://monchox.dev/).
+Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosystem (with **13+ unique external contributors** merged) while shipping custom software and micro-SaaS products at [monchox.dev](https://monchox.dev/).
+
+---
+
+### Certifications & Badges
+
+* **AI Fluency for builders** — *Claude Academy* (Issued Dec 20, 2026) · [Verify badge](https://academy.claude.com/verify/3419b6a13f3cc97925183fdd6a0a442e)
+* **AI Fluency: Framework and foundations** — *Claude Academy* (Issued Dec 19, 2026) · [Verify badge](https://academy.claude.com/verify/037efd9d61d148ef01ff3e7d4b6f1ecd)
 
 ---
 
 ### Maintained Open-Source Projects
 
-* **[mcp-trace](https://github.com/monchorox/mcp-trace)** — Zero-dependency CLI proxy, p95 latency profiler, latency histograms, live `tail`, `diff`, and strict JSON-RPC replay debugger for Model Context Protocol (MCP) stdio servers (`TypeScript`, 6 external contributors).
-* **[fastapi-nextjs-agent-starter](https://github.com/monchorox/fastapi-nextjs-agent-starter)** — Production-ready FastAPI + Next.js App Router starter with typed SSE streaming, tool traces, rate limiting, prompt-length guards, and security headers (`Python` / `TypeScript`, 8 external contributors).
+* **[mcp-trace](https://github.com/monchorox/mcp-trace)** — Zero-dependency CLI proxy, p95 latency profiler, latency histograms, live `tail`, `diff`, `merge`, and strict JSON-RPC replay debugger for Model Context Protocol (MCP) stdio servers (`TypeScript`, 6 external contributors).
+* **[fastapi-nextjs-agent-starter](https://github.com/monchorox/fastapi-nextjs-agent-starter)** — Production-ready FastAPI + Next.js App Router starter with typed SSE streaming, tool traces, conversation export (Markdown/JSON), rate limiting, prompt-length guards, and security headers (`Python` / `TypeScript`, 9 external contributors).
 * **[pocket-jarvis](https://github.com/monchorox/pocket-jarvis)** — Lightweight (~80 MB RAM, CPU-only) real-time voice assistant powered by Gemini Live API with adaptive VAD, Markdown session logs (`--save-log`), custom app shortcuts, and 27 safe local tools (`Python`).
 
 ---
@@ -22,15 +29,16 @@ Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosy
 
 ---
 
-### Selected Open-Source Contributions (27+ Merged PRs)
+### Selected Open-Source Contributions (49 Merged PRs)
 
-* **[shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent)** — 7 merged PRs improving multi-agent workflow UX, worker terminal state alignment, keyboard navigation, and localized API error handling (`X-Error-Code`).
-* **[TheVicky1/Safai_OS](https://github.com/TheVicky1/Safai_OS)** — 6 merged PRs covering computer vision dataset inspection, startup config validation, `AbortController` timeouts, HTTP security headers middleware, and secret-scanning tests.
-* **[tisankanj/slop-check](https://github.com/tisankanj/slop-check)** — 5 merged PRs adding static analysis rules, Rust test detection, and CLI base-branch warnings for detecting AI-generated code artifacts in git diffs.
+* **[TheVicky1/Safai_OS](https://github.com/TheVicky1/Safai_OS)** — 14 merged PRs covering FastAPI pagination/filtering, CV dataset exporters and box filters, verification worker tests, pre-commit tooling, architecture diagrams, startup config validation, and HTTP security headers.
+* **[tisankanj/slop-check](https://github.com/tisankanj/slop-check)** — 12 merged PRs adding SARIF 2.1.0 output, Vue/Svelte/HTML/CSS/SCSS/Less support, `--stdin` diff mode, file/block ignore markers, and static-analysis rules for AI-generated artifacts.
+* **[shuxiachai/academic-commercialization-agent](https://github.com/shuxiachai/academic-commercialization-agent)** — 9 merged PRs improving multilingual report display & decision-brief parsing (ES/FR/JA), multi-agent workflow UX, worker terminal state alignment, and localized API error handling (`X-Error-Code`).
+* **[prapaa-ai/agav](https://github.com/prapaa-ai/agav)** — 5 merged PRs delivering atomic prompt-history merging, parallel overview scanning, terminal AI coding agent workflow fixes, and unit test coverage.
 * **[FROWNINGdev/orm-lens](https://github.com/FROWNINGdev/orm-lens)** — 3 merged PRs translating the `docs/rules/` static-analysis reference into Spanish (including drift and DOL001–DOL041).
-* **[xukobong/nodedots](https://github.com/xukobong/nodedots)** — 2 merged PRs fixing catch-all/optional catch-all route matching and engine dependency analysis.
+* **[xukobong/nodedots](https://github.com/xukobong/nodedots)** — 3 merged PRs resolving `package.json` subpath imports, fixing catch-all/optional catch-all route matching, and improving engine dependency analysis.
 * **[SynthReaper/Kenri](https://github.com/SynthReaper/Kenri)** — 2 merged PRs hardening CSV/JSON bulk input parsing and adding CI documentation anchor checks.
-* **[prapaa-ai/agav](https://github.com/prapaa-ai/agav)** & **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** — Merged improvements across terminal AI coding agent workflows and UI quality tooling.
+* **[erkamyaman/unslop-anything](https://github.com/erkamyaman/unslop-anything)** — 1 merged PR improving UI quality tooling.
 
 ---
 
@@ -42,4 +50,4 @@ Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosy
 
 ---
 
-📫 **Contact:** [contacto@monchox.dev](mailto:contacto@monchox.dev) · [LinkedIn](https://www.linkedin.com/in/lucasmdlongo) · [monchox.dev](https://monchox.dev/) · [TikTok](https://www.tiktok.com/@monchorox)
+📬 **Contact:** [contacto@monchox.dev](mailto:contacto@monchox.dev) · [LinkedIn](https://www.linkedin.com/in/lucasmdlongo) · [monchox.dev](https://monchox.dev/) · [TikTok](https://www.tiktok.com/@monchorox)
