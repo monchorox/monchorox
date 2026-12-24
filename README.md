@@ -2,12 +2,13 @@
 
 I build production web applications, developer tools for AI agents, and real-time automation workflows using **Python (FastAPI)**, **TypeScript / Next.js**, and **LLM APIs**.
 
-Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosystem (with **13+ unique external contributors** merged) while shipping custom software and micro-SaaS products at [monchox.dev](https://monchox.dev/).
+Currently maintaining open-source tooling for the **MCP** and **AI agent** ecosystem (with **15 unique external contributors** merged) while shipping custom software and micro-SaaS products at [monchox.dev](https://monchox.dev/).
 
 ---
 
 ### Certifications & Badges (Anthropic · Claude Academy)
 
+* **Claude on Google Cloud** (Dec 2026) · [Verify](https://academy.claude.com/verify/195f28aa118bd442675fa55cc57e8eac)
 * **AI Fluency for builders** (Dec 2026) · [Verify](https://academy.claude.com/verify/3419b6a13f3cc97925183fdd6a0a442e)
 * **AI Fluency: Framework and foundations** (Dec 2026) · [Verify](https://academy.claude.com/verify/037efd9d61d148ef01ff3e7d4b6f1ecd)
 * **Model Context Protocol: Advanced topics** (Dec 2026) · [Verify](https://academy.claude.com/verify/4dc3f3da118bc7aa4926354808f95dfd)
